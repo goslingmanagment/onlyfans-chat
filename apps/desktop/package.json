@@ -30,7 +30,7 @@
     "@types/react-dom": "^19.2.3",
     "@vitejs/plugin-react": "^5.2.0",
     "bsqlite3-mc-node": "npm:better-sqlite3-multiple-ciphers@12.9.0",
-    "electron": "^41.7.2",
+    "electron": "^42.11.16",
     "electron-builder": "^26.15.3",
     "electron-vite": "^5.0.0",
     "react": "^19.2.7",
